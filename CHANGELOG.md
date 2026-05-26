@@ -5,6 +5,13 @@
 Формат основан на [Keep a Changelog](https://keepachangelog.com/ru/1.0.0/),
 и этот проект придерживается [Semantic Versioning](https://semver.org/lang/ru/).
 
+## [1.7.1] - 2026-05-26
+
+### Исправлено
+
+- Название env-переменной, отвечающей за username к Neo4j,
+  в README лабораторной работы №7
+
 ## [1.7.0] - 2026-05-18
 
 ### Добавлено
